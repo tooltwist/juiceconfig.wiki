@@ -89,10 +89,11 @@ Sometimes it's useful to have a different config file for each developer, which 
 
 
 ### Use in Non-NodeJS environments
-For non-nodeJS applications juice-client cannot be used from within the application, but it can be used to inject configuration values into config files. After installing juice-client using npm, the following command copies from a template to the destination file, replacing instances of $JUICE{path} with values from the config accessed by JUICE_CONFIG.
+For non-nodeJS applications juice-client cannot be used from within the application, but it instead provides a CLI interface to inject configuration values into config files. After installing juice-client using npm, the following command copies from a template to the destination file, replacing instances of $JUICE{path} with values from the config accessed by JUICE_CONFIG.
 
     node node_modules/@tooltwist/juice-client/bin/juice-cli.js install template/template-server.xml conf/server.xml
 
 This will normally be done immediately prior to starting your server (i.e. not at build time).
 
--oOo-
+This CLI allows juice-client to be used for Java and other languages. For example it can be used for Tomcat, which requires config files under the conf directory.
+
