@@ -1,0 +1,1 @@
+*juice-client-nodejs* is an npm library that simplifies accessing secure configuration information from a NodeJS application.
